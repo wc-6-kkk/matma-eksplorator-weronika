@@ -5,12 +5,12 @@
 // Rozwiąż konflikt podczas git merge, zachowując SWOJE imię i SWOJE zadanie!
 
 const profilUcznia = {
-    imieNazwisko: "SZEF PROJEKTU (Nadpisano na gałęzi main - zastąp swoim imieniem!)",
+    imieNazwisko: "Weronika Czu",
     klasa: "4 Technikum Programistyczne",
-    tytulZadania: "Zadanie Tymczasowe Szefa (Zastąp swoim zadaniem!)",
-    trescZadania: "Ile wynosi 2 + 2 * 2? (Pamiętaj o kolejności wykonywania działań!).",
-    wzorMatematyczny: "2 + (2 * 2) = 2 + 4 = 6",
-    poprawnaOdpowiedz: "6",
-    podpowiedz: "Najpierw mnożenie, potem dodawanie!",
+    tytulZadania: "Obliczanie pola trójkąta",
+    trescZadania: "Trójkąt ma podstawę o długości 10 cm i wysokość 6 cm. Oblicz jego pole. Wpisz samą liczbę.",
+    wzorMatematyczny: "P = (a × h) / 2 = (10 × 6) / 2 = 30 cm²",
+    poprawnaOdpowiedz: "30",
+    podpowiedz: "Pomnóż podstawę przez wysokość, a następnie podziel wynik przez 2!",
     wdrozenieCloudflare: "W przygotowaniu (Lokalnie)"
 };
