@@ -8,12 +8,12 @@
 //    "AKTYWNE - Wdrożono automatycznie przez Git Push!"
 
 const profilUcznia = {
-    imieNazwisko: "WPISZ SWOJE IMIĘ I NAZWISKO",
+    imieNazwisko: "Weronika Czu",
     klasa: "4 Technikum Programistyczne",
-    tytulZadania: "Zagadka Trójkąta Prostokątnego (Twierdzenie Pitagorasa)",
-    trescZadania: "Trójkąt prostokątny ma przyprostokątne o długości a = 6 cm oraz b = 8 cm. Oblicz długość przeciwprostokątnej c (wpisz samą liczbę).",
-    wzorMatematyczny: "a² + b² = c²   ⇒   6² + 8² = 36 + 64 = 100",
-    poprawnaOdpowiedz: "10",
-    podpowiedz: "Wyciągnij pierwiastek kwadratowy ze 100!",
+    tytulZadania: "Obliczanie pola trójkąta",
+    trescZadania: "Trójkąt ma podstawę o długości 10 cm i wysokość 6 cm. Oblicz jego pole. Wpisz samą liczbę.",
+    wzorMatematyczny: "P = (a × h) / 2 = (10 × 6) / 2 = 30 cm²",
+    poprawnaOdpowiedz: "30",
+    podpowiedz: "Pomnóż podstawę przez wysokość, a następnie podziel wynik przez 2!",
     wdrozenieCloudflare: "W przygotowaniu (Lokalnie)"
 };
